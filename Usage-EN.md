@@ -1,5 +1,5 @@
 # How to use File-Engine
-## 1. The default Ctrl + Alt + K calls out the search menu, which can be changed in the settings.   
+## 1. By default Ctrl + Alt + K calls out the search menu, which can be changed in the settings.   
 ## 2. Press Ctrl + Enter to open the folder where the corresponding file is located, Shift + Enter to run in administrator mode, Alt + Enter to copy the file path.   
 ## 3. Add ":full" in the search box to match the whole word, ":D" to search only the folder (Directory), ":F" to search only the file (File), you can combine, different rules please use ";" On, not case sensitive.   
 	Example 1: "test:f" ----> Only files containing "test" ("TEST" "Test" "TEst" ...).
