@@ -20,3 +20,4 @@
 ## 9. 支持多个关键字搜索，更加准确，不同关键字请用 ";" 隔开"。   
 	示例：“test:f;full;case”  --->  名称为test的文件。
 ## 10.支持在资源管理器上方停靠
+![yanshi.gif](https://raw.githubusercontent.com/XUANXUQAQ/File-Engine/master/%E6%BC%94%E7%A4%BAExplorer%20attach.gif)
