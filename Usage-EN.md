@@ -18,3 +18,5 @@
 ## 8. Set a priority search folder, where frequently used files can be placed.   
 ## 9. Support multiple keyword search, more accurate, please use ";" to separate different keywords. Support multiple keyword search, more accurate, please use ";" to separate different keywords.   
 	Example: "test:f;full;case" ---> A file named test.
+## 10.Support docking above the explorer
+![yanshi.gif](https://raw.githubusercontent.com/XUANXUQAQ/File-Engine/master/%E6%BC%94%E7%A4%BAExplorer%20attach.gif)
