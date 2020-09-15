@@ -9,3 +9,5 @@
 * [鼠标操作](https://github.com/XUANXUQAQ/File-Engine/wiki/%E9%BC%A0%E6%A0%87%E6%93%8D%E4%BD%9C)
 
 ## 设置
+* [设置界面](https://github.com/XUANXUQAQ/File-Engine/wiki/%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2)
+	 - 
