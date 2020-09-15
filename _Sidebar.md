@@ -10,4 +10,14 @@
 
 ## 设置
 * [设置界面](https://github.com/XUANXUQAQ/File-Engine/wiki/%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2)
-	 - 
+	 - [常规设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E5%B8%B8%E8%A7%84%E8%AE%BE%E7%BD%AE)
+	 - [搜索设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E6%90%9C%E7%B4%A2%E8%AE%BE%E7%BD%AE)
+	 - [搜索框设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E6%90%9C%E7%B4%A2%E6%A1%86%E8%AE%BE%E7%BD%AE)
+	 - [缓存设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E7%BC%93%E5%AD%98%E8%AE%BE%E7%BD%AE)
+	 - [代理设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E4%BB%A3%E7%90%86%E8%AE%BE%E7%BD%AE)
+	 - [插件设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E6%8F%92%E4%BB%B6%E8%AE%BE%E7%BD%AE)
+	 - [快捷键设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E5%BF%AB%E6%8D%B7%E9%94%AE%E8%AE%BE%E7%BD%AE)
+	 - [语言设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E8%AF%AD%E8%A8%80%E8%AE%BE%E7%BD%AE)
+	 - [自定义命令设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%91%BD%E4%BB%A4%E8%AE%BE%E7%BD%AE)
+	 - [颜色设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E9%A2%9C%E8%89%B2%E8%AE%BE%E7%BD%AE)
+	 - [关于界面](https://github.com/XUANXUQAQ/File-Engine/wiki/%E5%85%B3%E4%BA%8E%E7%95%8C%E9%9D%A2)
