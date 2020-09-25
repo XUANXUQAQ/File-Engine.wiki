@@ -8,6 +8,8 @@
 * [键盘操作](https://github.com/XUANXUQAQ/File-Engine/wiki/%E9%94%AE%E7%9B%98%E6%93%8D%E4%BD%9C)
 * [鼠标操作](https://github.com/XUANXUQAQ/File-Engine/wiki/%E9%BC%A0%E6%A0%87%E6%93%8D%E4%BD%9C)
 * [资源管理器贴靠模式](https://github.com/XUANXUQAQ/File-Engine/wiki/%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%99%A8%E8%B4%B4%E9%9D%A0)
+* [命令模式](https://github.com/XUANXUQAQ/File-Engine/wiki/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F)
+* [插件模式](https://github.com/XUANXUQAQ/File-Engine/wiki/%E6%8F%92%E4%BB%B6%E6%A8%A1%E5%BC%8F)
 
 ## 设置
 * [设置界面](https://github.com/XUANXUQAQ/File-Engine/wiki/%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2)
