@@ -15,7 +15,7 @@
 * [设置界面](https://github.com/XUANXUQAQ/File-Engine/wiki/%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2)
 	 - [常规设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E5%B8%B8%E8%A7%84%E8%AE%BE%E7%BD%AE)
 	 - [搜索设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E6%90%9C%E7%B4%A2%E8%AE%BE%E7%BD%AE)
-	 - [搜索框设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E6%90%9C%E7%B4%A2%E6%A1%86%E8%AE%BE%E7%BD%AE)
+	 - [界面设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E7%95%8C%E9%9D%A2%E8%AE%BE%E7%BD%AE)
 	 - [缓存设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E7%BC%93%E5%AD%98%E8%AE%BE%E7%BD%AE)
 	 - [代理设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E4%BB%A3%E7%90%86%E8%AE%BE%E7%BD%AE)
 	 - [插件设置](https://github.com/XUANXUQAQ/File-Engine/wiki/%E6%8F%92%E4%BB%B6%E8%AE%BE%E7%BD%AE)
